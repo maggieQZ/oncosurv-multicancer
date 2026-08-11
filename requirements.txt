@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+numpy
+lifelines
+xgboost
+matplotlib
+streamlit
